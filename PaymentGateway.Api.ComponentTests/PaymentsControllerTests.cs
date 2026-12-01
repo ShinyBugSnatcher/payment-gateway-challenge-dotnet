@@ -28,7 +28,7 @@ public class PaymentsControllerTests
             ExpiryYear = DateTime.UtcNow.Year + 2,
             ExpiryMonth = 12,
             Amount = 1000,
-            CardNumberLastFour = 4321,
+            CardNumberLastFour = "4321",
             Currency = "GBP"
         };
 

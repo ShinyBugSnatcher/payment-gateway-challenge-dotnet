@@ -174,11 +174,33 @@ public class PaymentServiceTests
             .ProcessPaymentAsync(request);
 
         // Assert
-        Assert.Equal(4321, response.CardNumberLastFour);
+        Assert.Equal("4321", response.CardNumberLastFour);
         Assert.Equal(request.ExpiryMonth, response.ExpiryMonth);
         Assert.Equal(request.ExpiryYear, response.ExpiryYear);
         Assert.Equal(request.Currency, response.Currency);
         Assert.Equal(request.Amount, response.Amount);
+    }
+
+    [InlineData("1234567890124321", "4321")]
+    [InlineData("1234567890120123", "0123")]
+    [InlineData("1234567890120001", "0001")]
+    [InlineData("1234567890120002", "0002")]
+    public async Task PreservesLastFourCardDigits(
+    string cardNumber,
+    string expectedLastFour)
+    {
+        // Arrange
+        var request = CreateValidPaymentRequest();
+        request.CardNumber = cardNumber;
+
+        SetupBankResponse(true);
+
+        // Act
+        var response = await _paymentService
+            .ProcessPaymentAsync(request);
+
+        // Assert
+        Assert.Equal(expectedLastFour, response.CardNumberLastFour);
     }
 
     [Fact]
