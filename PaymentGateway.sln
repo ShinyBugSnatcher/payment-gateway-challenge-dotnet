@@ -14,9 +14,6 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentGateway.Api.ComponentTests", "PaymentGateway.Api.ComponentTests\PaymentGateway.Api.ComponentTests.csproj", "{ACEF2A8B-327F-427D-AA64-752B19FAB4A7}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{47AE1AE2-06F2-4EF0-993C-20334D13342D}"
-	ProjectSection(SolutionItems) = preProject
-		README_JoshuaBird.md = README_JoshuaBird.md
-	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

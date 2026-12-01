@@ -1,6 +1,5 @@
 using PaymentGateway.Api.Extensions;
 using PaymentGateway.Api.Services;
-using PaymentGateway.Api.Validation;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,7 +9,6 @@ builder.Services.AddSwaggerDocumentation();
 
 builder.Services.AddSingleton<PaymentsRepository>();
 builder.Services.AddScoped<PaymentService>();
-builder.Services.AddScoped<PaymentRequestValidationHelper>();
 
 builder.Services.AddBankClient(builder.Configuration);
 

@@ -181,6 +181,7 @@ public class PaymentServiceTests
         Assert.Equal(request.Amount, response.Amount);
     }
 
+    [Theory]
     [InlineData("1234567890124321", "4321")]
     [InlineData("1234567890120123", "0123")]
     [InlineData("1234567890120001", "0001")]
