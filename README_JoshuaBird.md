@@ -148,8 +148,8 @@ Example authorised response:
 {
   "id": "7e345ea2-bacf-4f7a-8589-93a40d255d41",
   "status": 0,
-  "cardNumberLastFour": 4321,
-  "expiryMonth": 12,
+  "cardNumberLastFour": "4321",
+  "expiryMonth": 12,    
   "expiryYear": 2030,
   "currency": "GBP",
   "amount": 1000
